@@ -1,6 +1,6 @@
 <div align="center">
-Hey there, I'm MHD Hamdhi 👋
-Cybersecurity Learner | Developer | Technology Enthusiast
+<h1>Hey there, I'm MHD Hamdhi 👋
+Cybersecurity Learner | Developer | Technology Enthusiast</div></h1>
 <p>
   <a href="https://github.com/mhdhamdhi75">
     <img src="https://komarev.com/ghpvc/?username=mhdhamdhi75&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
